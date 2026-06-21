@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270640019673",
+    "project_id": "news-29e56",
+    "storage_bucket": "news-29e56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270640019673:android:ac89668a2b243246d126c8",
+        "android_client_info": {
+          "package_name": "com.example.remidi_1462300124"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfrXhUKfkt4FRJe4ffNZCzfy4C6py-qUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
